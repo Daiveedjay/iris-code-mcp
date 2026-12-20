@@ -1,5 +1,7 @@
 # Iris Code MCP launcher
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-daiveedjay-iris-code-mcp-82603bb5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-daiveedjay-iris-code-mcp-82603bb5)
+
 Give coding agents your project's real code-quality rules, findings, safe fixes and gate results.
 
 This repository contains the **npm launcher and setup documentation** for Iris Code's local MCP server. It starts the published `@iris-code/cli` package, which carries the implementation. The analysis engine's source is maintained separately and is not included here. The launcher declares the MIT license; this repository does not claim the whole Iris Code product is open source.
